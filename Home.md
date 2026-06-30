@@ -12,10 +12,10 @@ After cloning the repo checkout submodules with
 # create pre-industrial case (ocn tn1v3 L50)
 
 ## concentration driven
-./create_newcase -v --run-unsupported --case /users_home/cmcc/cmip01/cexp/B1850DEVLTbc.25 --compset 1850_CAM%DEV%LT%GHGMAM4_CLM51%BGC-CROP_CICE_NEMO%L75_HYDROS_SGLC_SWAV -res ne30pg3_n13 --machine cassandra
+./create_newcase -v --run-unsupported --case /users_home/cmcc/cmip01/cexp/B1850DEVLTbc.25 --compset 1850_CAM%DEV%LT%GHGMAM4_CLM51%BGC-CROP_CICE_NEMO%L75_HYDROS_SGLC_SWAV -res ne30pg3_n14 --machine cassandra
 
 ## emission driven
-./create_newcase -v --run-unsupported --case /users_home/cmcc/cmip01/cexp/esm-spinup-piControl --compset 1850_CAM%DEV%LT%GHGMAM4_CLM51%BGC-CROP_CICE_NEMO%L75_HYDROS_SGLC_SWAV_BGC%B -res ne30pg3_n13 --machine cassandra
+./create_newcase -v --run-unsupported --case /users_home/cmcc/cmip01/cexp/esm-spinup-piControl --compset 1850_CAM%DEV%LT%GHGMAM4_CLM51%BGC-CROP_CICE_NEMO%L75_HYDROS_SGLC_SWAV_BGC%B -res ne30pg3_n14 --machine cassandra
 
 **NOTE:** label **_BGC%B** activate 4 co2 tracers advected by the atmosphere (in cam namelist require co2_cycle=.true.)
 
