@@ -31,3 +31,12 @@ After cloning the repo checkout submodules with
 Edit the following
 - env_mach
 
+# MODEL TUNING
+
+## CAM
+
+Describe change in parameters and the expected impact/changes on model output
+
+## NEMO
+
+Describe change in parameters and the expected impact/changes on model output
