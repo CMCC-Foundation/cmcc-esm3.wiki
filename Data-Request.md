@@ -17,7 +17,7 @@ API NOTEBOOK https://github.com/CMIP-Data-Request/CMIP7_DReq_Software#notebooks
 - get json for all opportunities or use API to get specific variable group
 - filter variable groups using out list
 - split tier1 and tier2 (or similar)
-- create estimate of data size production
+- create estimate of data size production (in CMIP6 1 year of data production was about 100Gb)
 - refine selection
 - unique table with variables by frequency
 - match cmip variables with model raw data tables (cmip_reformatter)
