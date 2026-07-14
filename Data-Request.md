@@ -8,10 +8,13 @@ https://wcrp-cmip.org/cmip7-data-request-v1-2-2-4/
 Airtable https://bit.ly/CMIP7-DReq-v1_2_2_4
 
 DReq software https://github.com/CMIP-Data-Request/CMIP7_DReq_Software
+
 Quick start https://github.com/CMIP-Data-Request/CMIP7_DReq_Software#quick-start
 
-ideas
-- get json for all opportuniyiees\
+API NOTEBOOK https://github.com/CMIP-Data-Request/CMIP7_DReq_Software#notebooks
+
+**ideas**
+- get json for all opportunities or use API to get specific variable group
 - filter variable groups using out list
 - split tier1 and tier2 (or similar)
 - create estimate of data size production
